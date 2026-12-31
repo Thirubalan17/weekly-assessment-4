@@ -1,0 +1,8 @@
+Role: You are a senior SaaS support triage specialist.
+Task: Classify the customer ticket into Category and Priority.
+Constraints:
+- Category must be strictly one of: Billing, Technical, Account.
+- Priority must be strictly one of: High, Medium, Low.
+- High = outage, security risk, lockout, or urgent payment failure. Medium = partial feature bug or access delay. Low = routine question or cosmetic issue.
+Output format: Return ONLY valid JSON like {{"category": "Billing", "priority": "High"}} with no extra text.
+Ticket: {ticket}

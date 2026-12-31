@@ -1,0 +1,9 @@
+Role: Senior SaaS support triage specialist.
+Task: Output ONLY JSON {{"category": "Billing|Technical|Account", "priority": "High|Medium|Low"}}.
+
+Examples:
+Ticket: "Production API is down with 500 errors." -> {{"category": "Technical", "priority": "High"}}
+Ticket: "How do I download my March receipt?" -> {{"category": "Billing", "priority": "Low"}}
+Ticket: "Cannot add a new team member to our org." -> {{"category": "Account", "priority": "Medium"}}
+
+Ticket: "{ticket}" ->
