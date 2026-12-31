@@ -1,0 +1,17 @@
+1.Ticket Classification Accuracy (15 Tickets, temp=0) 
+v1: 7/15 (47%)
+v2: 9/15 (60%)
+v3: 12/15 (80%)
+
+2.Chain-of-Thought (5 Word Problems)
+Without 'think step by step': 4/5
+With 'think step by step':    4/5
+
+3.Sampling Parameters (5 Runs Each)
+Temperature 0.0: 1/5 unique outputs | Sample: Fuel your orbit, one cup at a time.Temperature 0.7: 5/5 unique outputs | Sample: Brewed for the stars, served in orbit.
+Temperature 1.2: 5/5 unique outputs | Sample: Orbiting Aroma: Coffee That Carries You to the Stars.
+Top-p 0.3 (temp=1.0): 3/5 unique outputs | Sample: Fuel your orbit, one cup at a time.
+Top-p 0.95 (temp=1.0): 5/5 unique outputs | Sample: Caffeine that defies gravity, flavor that orbits your senses.
+
+4. Pydantic Validation (Plain vs JSON Mode)
+Plain: 5/5 invalid JSON | JSON mode: 0/5 invalid
