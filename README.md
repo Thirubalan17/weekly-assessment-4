@@ -48,7 +48,7 @@ A hands-on repository covering foundation model benchmarks, token pricing, LLM c
 
 ## Getting Your Groq API Key (Required for Task 4)
 
-**Task 4 (`Task_4.py`)** uses the Groq API (`openai/gpt-oss-20b`) to run live evaluations across prompt versions, Chain-of-Thought reasoning, sampling settings, and JSON mode validation. *(Note: `Task_1.py` and `Task_3.py` run offline without an API key.)*
+**Task 4 (`Task_4.py`)** uses the Groq API (`openai/gpt-oss-20b`) to run live evaluations across prompt versions, Chain-of-Thought reasoning, sampling settings, and JSON mode validation.
 
 1. Visit the [GroqCloud Console](https://groq.com "GroqCloud Console") and sign in or create a free account.
 2. Open **API Keys** from the left sidebar and click **Create API Key**.
